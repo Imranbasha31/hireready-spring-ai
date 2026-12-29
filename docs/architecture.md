@@ -13,4 +13,4 @@
 5. The model answer is mapped directly onto the `MatchResult` Java record
    (structured output), so the API returns clean JSON.
 
-Interactive version: https://gitdiagram.com/Imranbasha31/hireready-ai
+Interactive version: https://gitdiagram.com/Imranbasha31/hireready-spring-ai
